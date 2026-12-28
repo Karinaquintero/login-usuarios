@@ -4,6 +4,8 @@ Login de usuarios con Python, Tkinter y SQLite.
 
 Aplicación de escritorio con una ventana de inicio de sesión que valida el email y la contraseña contra una base de datos SQLite.
 
+<img width="263" height="335" alt="image" src="https://github.com/user-attachments/assets/20e96cd8-6c80-40d1-af26-6d9baa75802f" />
+
 ## Funciones
 
 - Iniciar sesión con email y contraseña
